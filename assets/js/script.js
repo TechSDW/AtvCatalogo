@@ -52,7 +52,7 @@ function add2cart(event){
 function updateShopcart(){
     const total_items_cart = JSON.parse(localStorage.getItem("shopcart")) || []
 
-    for (var i = 0; i < total_items_cart.length - 2; i++){
+    for (var i = 0; i < total_items_cart.length - 2; i += 3){
         const new_item = document.createElement("div")
         new_item.classList.add("shopcart-item")
 
