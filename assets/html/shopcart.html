@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>WaterLife - Carrinho</title>
+        <link rel="stylesheet" href="../css/shopcart.css">
+    </head>
+
+    <body>
+        <nav>
+            <img src="../img/logo.png" alt="logo">
+
+            <div class="btn-nav">
+                <a href="../../index.html"><img src="../img/Icons/home.png" alt="home"></a>
+                <a href="../html/store.html"><img src="../img/Icons/store.png" alt="store"></a>
+                <a href="../html/shopcart.html"><img src="../img/Icons/shop-cart.png" alt="shopping cart"></a>
+                <a href="../html/profile.html"><img src="../img/Icons/user.png" alt="user"></a>
+            </div>
+        </nav>
+        
+        <h1>Seu carrinho</h1>
+
+        <main>
+            <section class="shopcart-section">
+                <div class="shopcart-item">
+                    <img src="../img/Product Images/GarrafaAgua.jpg" alt="Garrafa d'água">
+
+                    <div class="shopcart-item-info">
+                        <h1>Garrafa de agua</h1>
+
+                        <div class="shopcart-item-quantity">
+                            <p>Quantidade: </p>
+
+                            <input type="number" min="1" value="1" id="item-quantity-input">
+                        </div>
+                        
+                        <div class="item-price">
+                            <h2>Preço: R$</h2>
+
+                            <h2>68,44</h2>
+                        </div>
+
+                        <div class="remove-item">
+                            <button id="btn-remove-item">Remover</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="shopcart-item">
+                    <img src="../img/Product Images/GarrafaAgua.jpg" alt="Garrafa d'água">
+
+                    <div class="shopcart-item-info">
+                        <h1>Garrafa de agua</h1>
+
+                        <div class="shopcart-item-quantity">
+                            <p>Quantidade: </p>
+
+                            <input type="number" min="1" value="1" id="item-quantity-input">
+                        </div>
+                        
+                        <div class="item-price">
+                            <h2>Preço: R$</h2>
+
+                            <h2>68,44</h2>
+                        </div>
+
+                        <div class="remove-item">
+                            <button id="btn-remove-item">Remover</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <aside>
+                <div class="items-price">
+                    <h1>Valores:</h1>
+
+                    <div>
+                        <h2 style="margin-left: 1em;">Item(s)</h2>
+                        <h2 id="items-totalcost">R$68,44</h2>
+                    </div>
+
+                    <div>
+                        <h2 style="margin-left: 1em;">Frete</h2>
+                        <h2 id="taxes-totalcost">R$81,94</h2>
+                    </div>
+                </div>
+
+                <div class="total-cost">
+                    <div>
+                        <h1 class="total-title">Total:</h1>
+                        <h1 id="value-totalcost">R$150,38</h1>
+                    </div>
+
+                    <button>Finalizar compra</button>
+                </div>
+            </aside>
+        </main>
+
+        <script src="../js/script.js"></script>
+    </body>
+</html>

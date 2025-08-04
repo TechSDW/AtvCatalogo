@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+@font-face {
+    font-family: "BrightAura";
+    src: url(../fonts/bright_aura/Bright\ Aura.ttf),
+         url(../fonts/bright_aura/Bright\ Aura.otf);
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "MlkyNice";
+    src: url(../fonts/milky_nice/MilkyNice-Clean.ttf),
+         url(../fonts/milky_nice/MilkyNice-Clean.otf);
+    font-weight: normal;
+    font-size: normal;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+body{
+    background-color:rgb(30, 170, 230);
+    color: white;
+}
+
+header{
+    position: relative;
+    margin-bottom: 3em;
+}
+
+nav{
+    position: absolute;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: rgba(30, 94, 212, 0.7);
+    height: 5em;
+    align-items: center;
+}
+
+nav > img{
+    width: 4.3em;
+    height: 83%;
+    margin-left: 50px;
+    background-color: white;
+    border-radius: 100%;
+}
+
+.btn-nav{
+    display: flex;
+    justify-content: space-between;
+    margin-right: 1em;
+}
+
+.btn-nav img{
+    width: 60%;
+}
+
+
+header > h1{
+    position: absolute;
+    margin: 3.5em 30% 0 30%;
+    font-family: "BrightAura";
+    font-size: 60px;
+    text-align: center;
+    width: 10em;
+    color: #c7fdff;
+}
+
+header > img{
+    width: 100%;
+    height: 500px;
+}
+
+body > h1{
+    margin-left: 3em;
+    margin-bottom: 1em;
+    font-family: "MlkyNice";
+}
+
+section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    width: 100%;
+    margin-bottom: 3em;
+}
+
+.prod-item{
+    display: flex;
+    width: 40%;
+    align-items: center;
+    background-color: blueviolet;
+    justify-content: space-between;
+    font-family: "Nunito";
+    background-color: #a9eaeb;
+    border-radius: 1.5em;
+}
+
+.prod-item > img{
+    width: 50%;
+    height: 80%;
+    margin-left: 1em;
+    margin-right: 1em;
+    border: 2px solid rgb(9, 7, 114);
+    border-radius: 1em;
+}
+
+.prod-item-info{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: space-between;
+    margin-right: 1em;
+    height: 80%;
+    width: 40%;
+}
+
+.prod-item-info-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 60%;
+    margin-top: .5em;
+    color: rgb(12, 33, 148);
+}
+
+.prod-item-info-button{
+    display: flex;
+    flex-direction: column;
+    height: 28%;
+    justify-content: space-between;
+}
+
+.prod-item-info-button > button{
+    height: 2em;
+    background-color: rgb(30, 123, 230);
+    border: 1px solid rgb(9, 7, 114);
+    font-family: "MlkyNice";
+    border-radius: 10px;
+    color: white;
+}
+
+.new-product{
+    display: flex;
+    justify-content: end;
+}
+
+.new-product button{
+    width: 20em;
+    height: 3em;
+    background-color: rgb(30, 123, 230);
+    font-family: "MlkyNice";
+    border-radius: 10px;
+    border: 1px solid rgb(9, 7, 114);
+    color: white;
+    margin-right: 3em;
+}
